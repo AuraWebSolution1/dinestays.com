@@ -1,0 +1,165 @@
+/**
+ * CUSTOM CSS – Keyframes for animated gradient text and slide-in,
+ * which Tailwind utilities cannot define on their own.
+ */
+
+@keyframes gradient-flow {
+	0% {
+		background-position: 0% 50%;
+	}
+	100% {
+		background-position: 200% 50%;
+	}
+}
+
+@keyframes hero-in {
+	from {
+		opacity: 0;
+		transform: translateY(12px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+.text-gradient-flow,
+.text-gradient-flow-light {
+	background-size: 200% auto;
+	-webkit-background-clip: text;
+	background-clip: text;
+	color: transparent;
+	animation: gradient-flow 6s linear infinite;
+}
+
+.text-gradient-flow {
+	background-image: linear-gradient(90deg, #0e3b43, #1f8a8a, #e86a4f, #1f8a8a, #0e3b43);
+}
+
+.text-gradient-flow-light {
+	background-image: linear-gradient(90deg, #e86a4f, #ffb199, #7fd1c7, #ffb199, #e86a4f);
+}
+
+/* Dark "Aura" look for the platform home page – scoped token overrides */
+.aura-dark {
+	--font-sans: var(--font-display);
+	--font-heading: var(--font-display);
+	--color-ink: #f4f2fb;
+	--color-night: #07060b;
+	--color-background: #0a0910;
+	--color-card: #14111d;
+	--color-primary: #8b5cf6;
+	--color-primary-foreground: #ffffff;
+	--color-secondary: #1d1830;
+	--color-secondary-foreground: #c4b5fd;
+	--color-muted: #0f0d17;
+	--color-muted-foreground: #a8a3b8;
+	--color-accent: #d6539f;
+	--color-accent-foreground: #ffffff;
+	--color-border: #2a2636;
+	--color-input: #2a2636;
+	--color-ring: #a78bfa;
+	background-color: #0a0910;
+	color: #f4f2fb;
+	color-scheme: dark;
+}
+
+.aura-dark .text-gradient-flow,
+.aura-dark .text-gradient-flow-light {
+	background-image: linear-gradient(90deg, #8b5cf6, #a855f7, #d6539f, #a855f7, #8b5cf6);
+}
+
+/* Gradient call-to-action button (magenta → lilac) */
+.btn-aura {
+	background-image: linear-gradient(100deg, #d6539f 0%, #c06fc0 50%, #b9a6dc 100%);
+	color: #1b0f22;
+	box-shadow: 0 14px 40px -14px #d6539fb3;
+	transition:
+		filter 0.2s ease,
+		box-shadow 0.2s ease;
+}
+
+.btn-aura:hover {
+	filter: brightness(1.08);
+	box-shadow: 0 18px 50px -14px #d6539fe6;
+}
+
+/* Scroll-Reveal: Elemente gleiten beim Erscheinen sanft von unten ein */
+@keyframes reveal-up {
+  from {
+    opacity: 0;
+    translate: 0 24px;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+
+.reveal {
+  opacity: 0;
+}
+
+.reveal.is-visible {
+  animation: reveal-up 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) var(--reveal-delay, 0ms) both;
+}
+
+/* Wort-für-Wort-Überschriften */
+.reveal.reveal-words,
+.reveal.reveal-words.is-visible {
+  opacity: 1;
+  animation: none;
+}
+
+.reveal-words .word {
+  display: inline-block;
+  opacity: 0;
+}
+
+.reveal-words.is-visible .word {
+  animation: reveal-up 0.6s cubic-bezier(0.2, 0.7, 0.2, 1) var(--d, 0ms) both;
+}
+
+.reveal-words.is-visible .word.text-gradient-flow,
+.reveal-words.is-visible .word.text-gradient-flow-light {
+  animation:
+    reveal-up 0.6s cubic-bezier(0.2, 0.7, 0.2, 1) var(--d, 0ms) both,
+    gradient-flow 6s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal,
+  .reveal-words .word,
+  .reveal.is-visible,
+  .reveal-words.is-visible .word,
+  .reveal-words.is-visible .word.text-gradient-flow,
+  .reveal-words.is-visible .word.text-gradient-flow-light {
+    opacity: 1;
+    animation: none;
+  }
+}
+
+/* Barrierefreiheit: deutlich sichtbarer Tastatur-Fokus auf allen Seiten */
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+	outline: 3px solid var(--color-ring, #1f8a8a);
+	outline-offset: 2px;
+}
+
+/* Barrierefreiheit: Bewegungen reduzieren, wenn im System so eingestellt */
+@media (prefers-reduced-motion: reduce) {
+	*,
+	*::before,
+	*::after {
+		animation-duration: 0.01ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: 0.01ms !important;
+		scroll-behavior: auto !important;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.text-gradient-flow,
+	.text-gradient-flow-light {
+		animation: none;
+	}
+}

@@ -1,0 +1,47 @@
+{
+  "name": "supabase-react-template",
+  "private": true,
+  "version": "1.3.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@humanfs/node": "^0.16.8",
+    "@supabase/supabase-js": "^2.47.3",
+    "@types/leaflet": "^1.9.23",
+    "@types/qrcode": "^1.5.6",
+    "leaflet": "^1.9.4",
+    "lucide-react": "^0.468.0",
+    "nanoid": "^3.3.20",
+    "pino": "^10.4.0",
+    "postcss": "^8.5.34",
+    "qrcode": "^1.5.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router": "^7.1.0",
+    "source-map-js": "^1.2.4"
+  },
+  "devDependencies": {
+    "@elementor/sandbox-dev-scripts-injector": "latest",
+    "@eslint/js": "^9.39.5",
+    "@sticklightapp/sandbox-logger": "0.0.12",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^22.10.2",
+    "@types/react": "^18.3.13",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react-swc": "^4.3.3",
+    "eslint": "^9.39.5",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "eslint-plugin-react-refresh": "^0.4.26",
+    "globals": "^15.12.0",
+    "supabase": "^2.122.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "~5.6.2",
+    "typescript-eslint": "^8.74.0",
+    "vite": "^6.4.6"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "summary": "DineStays: Umbenennung, SEO-Adressen, Buchungsverlauf, Top-10-Slider",
+  "todos": [
+    {
+      "id": 1,
+      "description": "Bestand prüfen (Marke, Adressen, Bewertungen, Gastbereich)",
+      "files": [],
+      "status": "complete"
+    },
+    {
+      "id": 2,
+      "description": "Datenbank: SEO-Adressen mit Weiterleitung, Ranking-Werte für Top 10",
+      "files": [],
+      "status": "complete"
+    },
+    {
+      "id": 3,
+      "description": "Umbenennung zu DineStays inkl. Logo und SEO",
+      "files": [],
+      "status": "complete"
+    },
+    {
+      "id": 4,
+      "description": "Buchungsverlauf im Gastbereich + Top-10-Slider in den Portalen",
+      "files": [],
+      "status": "complete"
+    },
+    {
+      "id": 5,
+      "description": "Fehlerprüfung",
+      "files": [],
+      "status": "complete"
+    }
+  ],
+  "createdAt": "2026-12-02T01:49:13.242Z",
+  "updatedAt": "2026-12-02T02:01:17.180Z"
+}

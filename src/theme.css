@@ -1,0 +1,44 @@
+/**
+ * ⚠️ THEME CONFIGURATION — Tailwind v4
+ * Add custom theme values INSIDE the @theme { } block below.
+ * Do NOT nest @media, @layer, or other at-rules inside @theme.
+ * Do NOT create a tailwind.config.js — all theming is done here.
+ * Keep all { } braces balanced.
+ */
+@theme {
+	/* Fonts */
+	--font-sans: 'Inter', system-ui, sans-serif;
+	--font-heading: 'Schibsted Grotesk', 'Inter', system-ui, sans-serif;
+	--font-display: 'Manrope', 'Inter', system-ui, sans-serif;
+
+	/* Colors */
+	--color-ink: #0b1f24;
+	--color-night: #0b1f24;
+	--color-background: #ffffff;
+	--color-card: #ffffff;
+
+	--color-primary: #0e3b43;
+	--color-primary-foreground: #ffffff;
+
+	--color-secondary: #e3ecec;
+	--color-secondary-foreground: #0e3b43;
+
+	--color-destructive: var(--color-red-600);
+	--color-destructive-foreground: var(--color-white);
+
+	--color-muted: #f1f5f5;
+	--color-muted-foreground: #5a6e72;
+
+	--color-accent: #e86a4f;
+	--color-accent-foreground: #ffffff;
+
+	--color-border: #d8e2e3;
+	--color-input: #d8e2e3;
+	--color-ring: #e86a4f;
+
+	/* Radius */
+	--radius-sm: 0.375rem;
+	--radius-md: 0.5rem;
+	--radius-lg: 0.75rem;
+	--radius-xl: 1.25rem;
+}

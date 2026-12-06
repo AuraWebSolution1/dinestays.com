@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+Disallow: /unternehmen
+Disallow: /betreiber
+Disallow: /gast
+Disallow: /konto
+Disallow: /login
+Disallow: /bestaetigen
+Disallow: /checkin
+Disallow: /einbetten
+Disallow: /auth/
+Disallow: /*/buchen
+Disallow: /*/reserviert
